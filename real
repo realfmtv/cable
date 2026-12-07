@@ -235,8 +235,8 @@ http://45.188.229.33:8000/play/a13m/index.m3u8
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/AANDEMUNDO/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DAandE_stream_0t&_cdn_session=3537398349&_cdn_token=3134ff1855562b69f41459473c17c90fa6cd4a17
 #EXTINF:-1 tvg-id="MX | Cine Latino" tvg-name="MX | Cine Latino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Cine_Latino_logo.svg/250px-Cine_Latino_logo.svg.png" group-title="PELICULAS Y SERIES", 113 | Cine Latino
 http://200.57.28.141:8540/play/a05t
-#EXTINF:-1 tvg-id="BR | Eurochannel" tvg-name="BR | Eurochannel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Logo_Eurochannel.png/250px-Logo_Eurochannel.png" group-title="PELICULAS Y SERIES", 114 | Eurochannel
-http://200.57.28.141:8540/play/a03e
+#EXTINF:-1 tvg-id="AR | Movie Accion" tvg-name="AR | Movie Accion" tvg-logo="https://pbs.twimg.com/media/HY7rAWTX0AAIoFY?format=png&name=240x240" group-title="PELICULAS Y SERIES", 114 | Movie Accion
+https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
 #EXTINF:-1 tvg-id="USA | Europa Europa" tvg-name="USA | Europa Europa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/EUROPAEUROPALOGO2016.png/120px-EUROPAEUROPALOGO2016.png" group-title="PELICULAS Y SERIES", 115 | Europa Europa
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/EUROPAEUROPA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DEUROPAEUROPA_stream_gf&_cdn_session=3534425941&_cdn_token=ea47581bba60bf095c72bf58f392431076bef985
 #EXTINF:-1 tvg-id="USA | Lifetime" tvg-name="USA | Lifetime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/250px-Logo_Lifetime_2020.svg.png" group-title="PELICULAS Y SERIES", 116 | Lifetime
@@ -1494,7 +1494,7 @@ https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
 #EXTINF:-1 tvg-id="DO | Telemicro" tvg-name="DO | Telemicro" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/Telemicro_1997.png/revision/latest/scale-to-width-down/170?cb=20191125192220&path-prefix=es" group-title="REPUBLICA DOMINICANA", 933 | Telemicro || REPUBLICA DOMINICANA
 http://200.57.28.141:8540/play/a045
 #EXTINF:-1 tvg-id="DO | Antena 7" tvg-name="DO | Antena 7" tvg-logo="https://alba-do-antena7.cdn.mediatiquepress.com/wp-content/uploads/2023/07/8a1cd4762ba17011.png" group-title="REPUBLICA DOMINICANA", 934 | Antena 7 || REPUBLICA DOMINICANA
-https://hls.tvabierta.net/hls/007.m3u8
+https://d1jagpxpm5efql.cloudfront.net/0_3/index.m3u8
 #EXTINF:-1 tvg-id="DO | Telemedios canal 8" tvg-name="DO | Telemedios canal 8" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYDkwKjsR_qBgW9OdBWfqVLTOvEwaULgfLGMjNYHoGpg&s" group-title="REPUBLICA DOMINICANA", 935 | Telemedios canal 8 || REPUBLICA DOMINICANA
 https://hls.tvabierta.net/hls/008.m3u8
 #EXTINF:-1 tvg-id="DO | Color Visión" tvg-name="DO | Color Visión" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/ec05bd74826e90977bf051086434a04d.webp" group-title="REPUBLICA DOMINICANA", 936 | Color Visión || REPUBLICA DOMINICANA
